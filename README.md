@@ -1,5 +1,15 @@
 # 
+##Phone
 
+![p](https://github.com/bell-kevin/practiceAssignment6cs2350/blob/main/phone.png)
+
+##Tablet
+
+![p](https://github.com/bell-kevin/practiceAssignment6cs2350/blob/main/tablet.png)
+
+##Desktop
+
+![p](https://github.com/bell-kevin/practiceAssignment6cs2350/blob/main/desktop.png)
 
 == We're Using GitHub Under Protest ==
 
