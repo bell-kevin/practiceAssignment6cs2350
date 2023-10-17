@@ -1,14 +1,14 @@
 #
 
-#Phone
+# Phone
 
 ![p](https://github.com/bell-kevin/practiceAssignment6cs2350/blob/main/phone.png)
 
-#Tablet
+# Tablet
 
 ![p](https://github.com/bell-kevin/practiceAssignment6cs2350/blob/main/tablet.png)
 
-#Desktop
+# Desktop
 
 ![p](https://github.com/bell-kevin/practiceAssignment6cs2350/blob/main/desktop.png)
 
